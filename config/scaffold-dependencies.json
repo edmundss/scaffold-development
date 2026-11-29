@@ -1,0 +1,35 @@
+{
+    "exclude": {
+        "npm": [
+            "@lucide/vue",
+            "@types/node",
+            "@vueuse/core",
+            "class-variance-authority",
+            "clsx",
+            "concurrently",
+            "moment",
+            "reka-ui",
+            "temporal-polyfill",
+            "typescript",
+            "vite-plus",
+            "vue-input-otp",
+            "vue-tsc"
+        ],
+        "php": [
+            "fakerphp/faker",
+            "larastan/larastan",
+            "laravel/boost",
+            "laravel/chisel",
+            "laravel/pail",
+            "laravel/pao",
+            "laravel/pint",
+            "laravel/sail",
+            "laravel/tinker",
+            "mockery/mockery",
+            "nunomaduro/collision",
+            "phpunit/phpunit",
+            "wildside/userstamps",
+            "yajra/laravel-datatables-oracle"
+        ]
+    }
+}
